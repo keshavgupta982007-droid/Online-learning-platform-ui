@@ -1,0 +1,216 @@
+/* --------------------------------------------------------------
+   GLOBAL STYLES
+----------------------------------------------------------------*/
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f6f7fb;
+    transition: background 0.3s, color 0.3s;
+}
+.dark-mode {
+    background: #111;
+    color: #eee;
+}
+.container {
+    width: 90%;
+    margin: auto;
+}
+
+/* --------------------------------------------------------------
+   NAVBAR
+----------------------------------------------------------------*/
+nav {
+    background-color: #1a73e8;
+    padding: 15px 0;
+    color: white;
+}
+nav .logo {
+    float: left;
+    font-size: 24px;
+    font-weight: bold;
+}
+nav ul {
+    float: right;
+    list-style: none;
+    margin: 0;
+}
+nav ul li {
+    display: inline-block;
+    margin-left: 25px;
+}
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+}
+nav::after {
+    content: "";
+    display: table;
+    clear: both;
+}
+
+/* --------------------------------------------------------------
+   HERO SECTION
+----------------------------------------------------------------*/
+.hero {
+    text-align: center;
+    padding: 80px 20px;
+    background: #e8f0fe;
+}
+.hero h1 {
+    font-size: 40px;
+    color: #1a73e8;
+}
+.hero p {
+    font-size: 18px;
+}
+
+/* --------------------------------------------------------------
+   SEARCH BAR
+----------------------------------------------------------------*/
+.search-box {
+    text-align: center;
+    margin: 40px auto;
+}
+.search-box input {
+    width: 50%;
+    padding: 12px;
+    border: 1px solid #aaa;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+/* --------------------------------------------------------------
+   CATEGORIES
+----------------------------------------------------------------*/
+.categories {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+.category {
+    background: #fff;
+    padding: 15px 25px;
+    border-radius: 10px;
+    box-shadow: 0 0 8px rgba(0,0,0,0.1);
+    cursor: pointer;
+}
+.dark-mode .category {
+    background: #222;
+}
+
+/* --------------------------------------------------------------
+   COURSE CARDS
+----------------------------------------------------------------*/
+.course-container {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+.course-card {
+    width: 30%;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+.course-card:hover {
+    transform: translateY(-5px);
+}
+.dark-mode .course-card {
+    background: #222;
+    color: #fff;
+}
+.course-card img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+/* --------------------------------------------------------------
+   COURSE DETAIL PAGE
+----------------------------------------------------------------*/
+.course-detail {
+    display: flex;
+    gap: 30px;
+    margin: 50px 0;
+}
+.course-detail img {
+    width: 40%;
+    border-radius: 10px;
+}
+
+/* --------------------------------------------------------------
+   AUTH PAGES (LOGIN / SIGNUP)
+----------------------------------------------------------------*/
+.auth-box {
+    width: 350px;
+    margin: 60px auto;
+    padding: 30px;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+.auth-box input {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 5px;
+}
+.auth-box button {
+    width: 100%;
+    padding: 12px;
+    background: #1a73e8;
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
+
+/* --------------------------------------------------------------
+   DASHBOARD SIDEBAR
+----------------------------------------------------------------*/
+.sidebar {
+    width: 22%;
+    background: #1a73e8;
+    min-height: 100vh;
+    color: white;
+    padding: 20px;
+    position: fixed;
+}
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+}
+.sidebar ul li {
+    margin: 20px 0;
+}
+.sidebar ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+/* DASHBOARD CONTENT */
+.dashboard-content {
+    margin-left: 25%;
+    padding: 40px;
+}
+
+/* --------------------------------------------------------------
+   RESPONSIVE DESIGN
+----------------------------------------------------------------*/
+@media (max-width: 768px) {
+    .course-card {
+        width: 100%;
+    }
+    .course-detail {
+        flex-direction: column;
+    }
+    .course-detail img {
+        width: 100%;
+    }
+    nav ul li {
+        display: block;
+        margin: 10px 0;
+    }
+}
